@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Midman & Reseller Trusted</title>
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase; /* Forces all text to be uppercase */
+        }
+
+        body {
+            /* Fallback gradient mixing Black, Deep Purple, and Navy Blue in case back.jpg is missing */
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.65), rgba(15, 0, 31, 0.75)), url('back.jpg');
+            background-color: #030008;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 40px 20px;
+            color: #ffffff;
+        }
+
+        /* Base structural wrapper */
+        .wrapper {
+            width: 100%;
+            max-width: 650px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px; 
+        }
+
+        /* MAIN HEADING CARD (Ultra Reflective Glassmorphism - Blue Black Purple) */
+        .header-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(10, 0, 20, 0.75));
+            backdrop-filter: blur(25px) saturate(200%);
+            -webkit-backdrop-filter: blur(25px) saturate(200%);
+            border: 2px solid rgba(140, 0, 255, 0.3); /* Purple primary tint edge */
+            border-top: 2px solid rgba(0, 210, 255, 0.45); /* High reflection Blue glare rim on top */
+            border-left: 2px solid rgba(255, 255, 255, 0.25);
+            border-radius: 24px;
+            padding: 45px 35px;
+            text-align: center;
+            /* Deep black drop shadows coupled with neon purple and blue ambient glowing layers */
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.9), 
+                        0 0 30px rgba(110, 0, 255, 0.2),
+                        0 0 50px rgba(0, 102, 255, 0.15),
+                        inset 0 1px 2px rgba(255, 255, 255, 0.2);
+        }
+
+        h1 {
+            font-weight: 900;
+            font-size: 2.3rem; 
+            background: linear-gradient(45deg, #00d2ff, #8c00ff, #00d2ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            letter-spacing: 1.5px;
+            line-height: 1.2;
+            filter: drop-shadow(0 0 10px rgba(140, 0, 255, 0.4));
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            color: #a170ff;
+            margin-bottom: 35px;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+        }
+
+        /* Navigation Buttons (Blue & Purple themed) */
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            background: rgba(140, 0, 255, 0.15);
+            border: 1px solid #6e00ff;
+            color: #00d2ff;
+            padding: 14px 28px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            letter-spacing: 1px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 15px rgba(110, 0, 255, 0.2);
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #0055ff, #8c00ff);
+            color: #ffffff;
+            border-color: #ffffff;
+            box-shadow: 0 0 25px rgba(140, 0, 255, 0.6), 0 0 15px rgba(0, 210, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* Search Bar (Deep Velvet Black/Purple ringed with Cyan) */
+        .search-bar {
+            width: 100%;
+            padding: 16px 24px;
+            background: rgba(5, 0, 10, 0.85);
+            border: 1.5px solid rgba(140, 0, 255, 0.35);
+            border-radius: 50px;
+            color: #ffffff;
+            font-size: 0.9rem;
+            outline: none;
+            transition: all 0.3s ease;
+            letter-spacing: 1.5px;
+            text-align: center;
+        }
+
+        .search-bar:focus {
+            border-color: #00d2ff;
+            background: rgba(0, 0, 0, 0.95);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.4), inset 0 0 10px rgba(140, 0, 255, 0.2);
+        }
+
+        .search-bar::placeholder {
+            color: rgba(161, 112, 255, 0.4);
+        }
+
+        /* SEPARATED LIST BLOCKS */
+        .list-container-box {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(5, 0, 15, 0.65));
+            backdrop-filter: blur(20px) saturate(160%);
+            -webkit-backdrop-filter: blur(20px) saturate(160%);
+            border: 1px solid rgba(140, 0, 255, 0.2);
+            border-top: 1px solid rgba(0, 210, 255, 0.25);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 900;
+            color: #00d2ff;
+            text-align: left;
+            margin-bottom: 20px;
+            letter-spacing: 1.5px;
+            border-left: 4px solid #8c00ff;
+            padding-left: 12px;
+        }
+
+        /* SEPARATED INDIVIDUAL ITEM CARDS (Obsidian Black with reflective Purple & Blue edges) */
+        .item-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0.85));
+            border: 1.5px solid rgba(140, 0, 255, 0.35);
+            border-top: 1.5px solid rgba(0, 210, 255, 0.3);
+            border-radius: 16px;
+            padding: 20px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px; 
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .item-card:last-of-type {
+            margin-bottom: 0; 
+        }
+
+        .item-card:hover {
+            border-color: #00d2ff;
+            border-top-color: #ffffff;
+            background: rgba(10, 0, 20, 0.95);
+            box-shadow: 0 0 20px rgba(140, 0, 255, 0.35), 0 0 10px rgba(0, 210, 255, 0.2);
+            transform: scale(1.015) translateY(-1px);
+        }
+
+        .item-info {
+            text-align: left;
+        }
+
+        .item-name {
+            font-weight: 900;
+            font-size: 1.1rem;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .item-role {
+            font-size: 0.75rem;
+            color: #a170ff;
+            font-weight: 700;
+            margin-top: 4px;
+            letter-spacing: 1px;
+        }
+
+        /* Ultra Reflective Cyberpunk Link Button */
+        .wa-link {
+            background: linear-gradient(135deg, #05000a, #4d0099);
+            border: 1px solid #00d2ff;
+            border-top: 1px solid rgba(255, 255, 255, 0.4);
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            box-shadow: 0 0 10px rgba(77, 0, 153, 0.5);
+        }
+
+        .wa-link:hover {
+            background: linear-gradient(135deg, #0055ff, #8c00ff);
+            color: #ffffff;
+            border-color: #ffffff;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+            font-weight: 900;
+        }
+
+        .coming-soon {
+            font-size: 0.75rem;
+            color: #6e00ff;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-top: 20px;
+            text-align: left;
+            padding-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        
+        <!-- SEPARATED HEADING CARD (TOP) -->
+        <div class="header-card">
+            <h1>List Midman Dan Reseller Trusted</h1>
+            <p class="subtitle">Ini adalah senarai midman dan reseller trusted.</p>
+
+            <!-- Action Navigation Buttons -->
+            <div class="btn-container">
+                <a href="#midman-section" class="btn">List Midman</a>
+                <a href="#reseller-section" class="btn">List Reseller</a>
+            </div>
+
+            <!-- Dynamic Search Input -->
+            <input type="text" id="searchInput" class="search-bar" placeholder="CARI KEDAI ATAU NAMA...">
+        </div>
+
+        <!-- SEPARATED MIDMAN CONTAINER BLOCK -->
+        <div class="list-container-box" id="midman-section">
+            <div class="section-title">List Midman:</div>
+            
+            <!-- Separated Item Card 1 -->
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-name">Qilxstore</div>
+                    <div class="item-role">Owner</div>
+                </div>
+                <a href="https://wa.me/60185787338" target="_blank" class="wa-link">WhatsApp</a>
+            </div>
+            
+            <div class="coming-soon">Lebih banyak lagi akan datang tidak lama lagi</div>
+        </div>
+
+        <!-- SEPARATED RESELLER CONTAINER BLOCK -->
+        <div class="list-container-box" id="reseller-section">
+            <div class="section-title">List Reseller:</div>
+            
+            <!-- Separated Item Card 2 -->
+            <div class="item-card">
+                <div class="item-info">
+                    <div class="item-name">Qilxstore</div>
+                    <div class="item-role">Owner</div>
+                </div>
+                <a href="https://wa.me/60185787338" target="_blank" class="wa-link">WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Live Dynamic Search Logic -->
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            let filter = this.value.toUpperCase();
+            let cards = document.querySelectorAll('.item-card');
+            
+            cards.forEach(function(card) {
+                let name = card.querySelector('.item-name').textContent || card.querySelector('.item-name').innerText;
+                if (name.toUpperCase().indexOf(filter) > -1) {
+                    card.style.display = "flex";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
